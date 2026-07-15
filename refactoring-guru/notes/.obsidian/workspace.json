@@ -1,0 +1,258 @@
+{
+  "main": {
+    "id": "e4b4e02f6b79838f",
+    "type": "split",
+    "children": [
+      {
+        "id": "f3e34cfcf6cb13c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dab8c6e7cda4c419",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "lld-practice/Meeting room scheduler.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Meeting room scheduler"
+            }
+          },
+          {
+            "id": "160e7e048964e247",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "lld-practice/Digital Wallet System.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Digital Wallet System"
+            }
+          },
+          {
+            "id": "8912fd38d154ea29",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "lld-practice/Food delivery platform.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Food delivery platform"
+            }
+          },
+          {
+            "id": "c0cf5e560a5fc7b5",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "lld-practice/Drawing 2026-04-05 13.17.15.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-04-05 13.17.15.excalidraw"
+            }
+          },
+          {
+            "id": "fb2c32909d8da597",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "lld-practice/Parking lot.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Parking lot"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d1ce7cb678aeeec3",
+    "type": "split",
+    "children": [
+      {
+        "id": "ff8a09bce81d355a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "46058ad7551ecb45",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f4855b9bc6a54334",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e7e80349f0ef9d86",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 338.5
+  },
+  "right": {
+    "id": "cf86be37ffabfac8",
+    "type": "split",
+    "children": [
+      {
+        "id": "3283d5cffc836bf0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "901cb851d7c88b75",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "lld-practice/Drawing 2026-04-05 13.17.15.excalidraw.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Drawing 2026-04-05 13.17.15.excalidraw"
+            }
+          },
+          {
+            "id": "a79e5436fe10b7c2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "OBSERVER_README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from OBSERVER_README"
+            }
+          },
+          {
+            "id": "2f4d34064641d5a7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2be42c27ed6f129e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "OBSERVER_README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of OBSERVER_README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "fb2c32909d8da597",
+  "lastOpenFiles": [
+    "lld-practice/Meeting room scheduler.md",
+    "lld-practice/Movie booking system.md",
+    "lld-practice/Parking lot.md",
+    "lld-practice/Food delivery platform.md",
+    "lld-practice/Drawing 2026-04-05 13.17.15.excalidraw.md",
+    "lld-practice/Digital Wallet System.md",
+    "OBSERVER_README.md",
+    "lld-practice/Elevator System.md",
+    "Excalidraw/Drawing 2026-03-29 10.58.32.excalidraw.md",
+    "Excalidraw/Uber.md",
+    "lld-practice",
+    "SINGLETON_README.md",
+    "STRATEGY_README.md",
+    "ADAPTER_README.md",
+    "BUILDER_README.md",
+    "FACTORY_METHOD_README.md",
+    "factory_method.png",
+    "Excalidraw/Drawing 2025-09-03 08.36.26.excalidraw.md",
+    "Untitled 2.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "Untitled 3.base",
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "Untitled.base",
+    "Excalidraw",
+    "CHAIN_OF_RESPONSIBILITY.MD",
+    "Pasted image 20250703175141.png",
+    "Pasted image 20250703175136.png",
+    "image-4.png",
+    "COMPOSITE_README.md",
+    "builder.png",
+    "image-3.png",
+    "image-2.png",
+    "image-1.png"
+  ]
+}
